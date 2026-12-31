@@ -12,6 +12,9 @@ git clone --filter=blob:none https://github.com/jwhengeveld/openworld-engine ../
 pack.json              beschrijving, spellen, wat ze nodig hebben, licentie; de lijst onderaan vult `uitgeven` in
 spellen/<id>/spel.js   het spel: start, stop, stap, stand, markers
 spellen/<id>/tegel.webp de tegel op het startscherm (640 bij 360)
+wereld.js              maakt van de stad de dozen en hoogtes waar de slingerkern mee rekent (2,5 keer zo groot)
+bron/                  de slingerkern van swingverse (MIT); wat eraan veranderd is staat in bron/LEESMIJ.md
+.test/                 een nagemaakte straat om de kern zonder browser te proberen; gaat niet mee in het pakket
 teksten/               per taal een bestand
 ```
 

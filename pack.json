@@ -6,7 +6,7 @@
   "naam": "Spinnenmodus",
   "beschrijving": "Slinger aan een draad door de straten van je eigen stad, ren tegen gevels op en bezorg pakjes van dak tot dak.",
   "versie": "1.0.0",
-  "engineMin": "2.7.3",
+  "engineMin": "2.7.4",
   "maker": {
     "naam": "jwhengeveld"
   },
@@ -36,7 +36,8 @@
       "ingang": "spellen/spinnen/spel.js",
       "css": "spellen/spinnen/spel.css",
       "beeld": "spellen/spinnen/tegel.webp",
-      "nodig": {}
+      "nodig": {},
+      "vervangt": "daklijn"
     }
   ],
   "beelden": {
@@ -47,7 +48,7 @@
     "en": "teksten/en.json"
   },
   "aantalBestanden": 29,
-  "totaalBytes": 255206,
+  "totaalBytes": 306280,
   "bestanden": [
     { "pad": "bron/LEESMIJ.md", "grootte": 741, "hash": "eb925a113bb4552844ac87ef0c8c1a81d058a4eeec69390d7f5f5981202cb85c" },
     { "pad": "bron/LICENTIE-swingverse.txt", "grootte": 1074, "hash": "c11168234f932c4a39bb640571079e73b178b4459682a5507e5944ad723058b3" },
@@ -74,7 +75,7 @@
     { "pad": "spellen/spinnen/spel.css", "grootte": 955, "hash": "84203c000bcaeb8351dd456e741ae3fba333eedac3c72fb6d058b545f11bd1e5" },
     { "pad": "spellen/spinnen/spel.js", "grootte": 11397, "hash": "8083c808421c79cb1b4e62961ea6dc200068a66f3f9a5a9cf02d1a6f3e55e87d" },
     { "pad": "spellen/spinnen/stad.js", "grootte": 2903, "hash": "f192e7611ae22273a2de0b6307e0bc51d3eba253de71f3d274acfbf198abceea" },
-    { "pad": "spellen/spinnen/tegel.webp", "grootte": 4820, "hash": "df9edb2252188417dafd9e8b2dd00c9f201689893ba404963ad54f515c7a985f" },
+    { "pad": "spellen/spinnen/tegel.webp", "grootte": 55894, "hash": "1dc6e356a20d55352671d4f8dff8aaa391972e05d8f415843194a2e4568a0892" },
     { "pad": "teksten/en.json", "grootte": 1278, "hash": "9aa925b7945a660c0a296c19021866daec5eb61361f8ce7818b2660cf3c5ddb8" },
     { "pad": "teksten/nl.json", "grootte": 1260, "hash": "2e8aef2733ce94c3f760e5280fddcfdf8dc58d2e7eedc924d52e029e0f4c363f" },
     { "pad": "wereld.js", "grootte": 3515, "hash": "72b53173c01f8522f6c75fe10c60dbac50e53504e745846f1b9de426a3a54390" }
