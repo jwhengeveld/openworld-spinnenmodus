@@ -1,0 +1,9 @@
+/* de stand linksboven zegt al genoeg: de meters en de gewone aanraakknoppen van het vliegen blijven weg */
+body.spinnenmodus :is(#vlucht,#speed){display:none}
+body.touch.spinnenmodus #touch :is(#t-gas,#t-brake,#t-hb,#t-horn,#t-fire,#t-act,#t-nit,#t-aim,#t-weg){display:none}
+#sp-knoppen{display:none;position:fixed;right:calc(14px + env(safe-area-inset-right));bottom:calc(78px + env(safe-area-inset-bottom));z-index:30;gap:12px;align-items:flex-end}
+body.touch.spinnenmodus:not(.uitslag-open,.start) #sp-knoppen{display:flex}
+#sp-knoppen button{width:76px;height:76px;border-radius:50%;border:2px solid #fff;background:rgba(20,56,42,.82);color:#fff;font:700 16px/1 Overpass,Arial,sans-serif;touch-action:none;user-select:none;-webkit-user-select:none}
+#sp-knoppen .sp-draad{width:104px;height:104px;background:rgba(240,124,31,.9);font-size:20px}
+#sp-knoppen .sp-duik{width:60px;height:60px;font-size:14px}
+#sp-knoppen button.on{filter:brightness(1.35)}

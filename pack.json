@@ -1,0 +1,82 @@
+{
+  "$schema": "https://raw.githubusercontent.com/jwhengeveld/openworld-engine/main/docs/schema/pack-2.schema.json",
+  "formaat": 2,
+  "soort": "spel",
+  "id": "spinnenmodus",
+  "naam": "Spinnenmodus",
+  "beschrijving": "Slinger aan een draad door de straten van je eigen stad, ren tegen gevels op en bezorg pakjes van dak tot dak.",
+  "versie": "1.0.0",
+  "engineMin": "2.7.3",
+  "maker": {
+    "naam": "jwhengeveld"
+  },
+  "contact": "https://github.com/jwhengeveld/openworld-spinnenmodus/issues",
+  "repository": "https://github.com/jwhengeveld/openworld-spinnenmodus",
+  "licentie": {
+    "code": "MIT",
+    "beelden": "CC-BY-4.0",
+    "teksten": "CC-BY-4.0"
+  },
+  "bronvermelding": [
+    "Slingeren, klimmen en springen (map bron): swingverse van Thompson Labs LLC, MIT, https://github.com/earthtojake/swingverse"
+  ],
+  "talen": [
+    "nl",
+    "en"
+  ],
+  "leeftijd": {
+    "min": 0
+  },
+  "afhankelijk": [],
+  "spellen": [
+    {
+      "id": "spinnen",
+      "naam": "Spinnenmodus",
+      "desc": "Slinger door de straten en bezorg pakjes van dak tot dak.",
+      "ingang": "spellen/spinnen/spel.js",
+      "css": "spellen/spinnen/spel.css",
+      "beeld": "spellen/spinnen/tegel.webp",
+      "nodig": {}
+    }
+  ],
+  "beelden": {
+    "tegel": "spellen/spinnen/tegel.webp"
+  },
+  "teksten": {
+    "nl": "teksten/nl.json",
+    "en": "teksten/en.json"
+  },
+  "aantalBestanden": 29,
+  "totaalBytes": 255206,
+  "bestanden": [
+    { "pad": "bron/LEESMIJ.md", "grootte": 741, "hash": "eb925a113bb4552844ac87ef0c8c1a81d058a4eeec69390d7f5f5981202cb85c" },
+    { "pad": "bron/LICENTIE-swingverse.txt", "grootte": 1074, "hash": "c11168234f932c4a39bb640571079e73b178b4459682a5507e5944ad723058b3" },
+    { "pad": "bron/motion/awning.js", "grootte": 2249, "hash": "2c5a12e2f0c4add0cec25e34932486f422704dae96c050e4bde9ec87994e2a44" },
+    { "pad": "bron/motion/bank.js", "grootte": 9061, "hash": "9ff264654562419542b1448b3d2cf005eb3d3014a54804b766c8cd7ce5173b37" },
+    { "pad": "bron/motion/body.js", "grootte": 25839, "hash": "027e6e1961f20120356a7d9890f253c4d3a21eb0322f4a1bab73e12bfcc54c13" },
+    { "pad": "bron/motion/geometry.js", "grootte": 19637, "hash": "3dc1e3bcf49bc460dbd2e4e227e4066a2da575721117deb8c2e5993471175202" },
+    { "pad": "bron/motion/hooks.js", "grootte": 8425, "hash": "c808bf7c2ee4bda64945aca7cb409da16851c369b2c587841111fb6b27b67c68" },
+    { "pad": "bron/motion/limits.js", "grootte": 8185, "hash": "658077de6e735a2b905da006c77010e74c725f2292646506db7971015ddc5957" },
+    { "pad": "bron/motion/parkour.js", "grootte": 37699, "hash": "02aaa6721eead58717b955d17d0b91986aca4b011854f374784390853492e1c7" },
+    { "pad": "bron/motion/stance.js", "grootte": 812, "hash": "465712c95a72b1942dbf9e4096f98d0ac4b9b573c9f9a4b483f45fe04837fd44" },
+    { "pad": "bron/motion/strand.js", "grootte": 16078, "hash": "ce804a5cf62b6c016b5f0dd2e7391db198033b4b0dff471e08ee112aa76f0de8" },
+    { "pad": "bron/motion/tether.js", "grootte": 9444, "hash": "9fbd1f7454027257ac12c375aec95100f2837501d1ace3a4783e4f2aeeb088c6" },
+    { "pad": "bron/motion/wallrun.js", "grootte": 6074, "hash": "eab41b6f387aad2b0830e7d334109418bdb2883ee3ce578e1995c58dd97233e7" },
+    { "pad": "bron/motion/water.js", "grootte": 3527, "hash": "377512b372686583e54c67270eb5515325dc12f2e903f4d43a50a28a4fb9da77" },
+    { "pad": "bron/motion/wind.js", "grootte": 2561, "hash": "2bc0f4e615119db41354c9a4ff1fb01a86b273bd2a1ce57ef2150258616ce670" },
+    { "pad": "bron/motion/zip.js", "grootte": 8482, "hash": "9013abcd7e7b73e320ed4e0033f8515126a57407cf0cc4d9fc43a24110bcee64" },
+    { "pad": "bron/motor.js", "grootte": 55394, "hash": "018b492ad37097ea8227851761a44a2fcbeea84ee67ba9ce48196312f59bcbc8" },
+    { "pad": "spellen/spinnen/camera.js", "grootte": 2883, "hash": "c00ce411183f9a986ed57e73182ef24c213b7f4d002fdef78af33ac5413952f3" },
+    { "pad": "spellen/spinnen/figuur.js", "grootte": 5105, "hash": "0555c8f2c78372fd52b306409e485134ad56443b6923eb33800be8b4c036c1da" },
+    { "pad": "spellen/spinnen/koerier.js", "grootte": 2950, "hash": "181d772a44bbbd6369d85b2c5247d33c1242e77dc2434d6d1f9557ece4f09450" },
+    { "pad": "spellen/spinnen/route.js", "grootte": 1502, "hash": "ca7ba6191483511d0759ccd53e509fdce6a3a452e10f8155a6c0e4db43d32652" },
+    { "pad": "spellen/spinnen/scherm.js", "grootte": 1356, "hash": "a9af8584f149286cda8bebe4da6e5dd225b854ba5d616785ce10761666b698e1" },
+    { "pad": "spellen/spinnen/spel.css", "grootte": 955, "hash": "84203c000bcaeb8351dd456e741ae3fba333eedac3c72fb6d058b545f11bd1e5" },
+    { "pad": "spellen/spinnen/spel.js", "grootte": 11397, "hash": "8083c808421c79cb1b4e62961ea6dc200068a66f3f9a5a9cf02d1a6f3e55e87d" },
+    { "pad": "spellen/spinnen/stad.js", "grootte": 2903, "hash": "f192e7611ae22273a2de0b6307e0bc51d3eba253de71f3d274acfbf198abceea" },
+    { "pad": "spellen/spinnen/tegel.webp", "grootte": 4820, "hash": "df9edb2252188417dafd9e8b2dd00c9f201689893ba404963ad54f515c7a985f" },
+    { "pad": "teksten/en.json", "grootte": 1278, "hash": "9aa925b7945a660c0a296c19021866daec5eb61361f8ce7818b2660cf3c5ddb8" },
+    { "pad": "teksten/nl.json", "grootte": 1260, "hash": "2e8aef2733ce94c3f760e5280fddcfdf8dc58d2e7eedc924d52e029e0f4c363f" },
+    { "pad": "wereld.js", "grootte": 3515, "hash": "72b53173c01f8522f6c75fe10c60dbac50e53504e745846f1b9de426a3a54390" }
+  ]
+}
