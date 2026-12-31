@@ -5,8 +5,8 @@
   "id": "spinnenmodus",
   "naam": "Spinnenmodus",
   "beschrijving": "Slinger aan een draad door de straten van je eigen stad, ren tegen gevels op en bezorg pakjes van dak tot dak.",
-  "versie": "1.0.0",
-  "engineMin": "2.7.4",
+  "versie": "1.0.1",
+  "engineMin": "2.7.3",
   "maker": {
     "naam": "jwhengeveld"
   },
